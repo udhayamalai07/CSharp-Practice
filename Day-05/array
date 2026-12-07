@@ -1,0 +1,53 @@
+ string[] cars = { "bmw", "rolesroyale", "maruthi", "mahindra" };
+            cars[2] = "udhaya";
+            Console.WriteLine(cars[2]); 
+            string[] cars = { "bmw", "rolesroyale", "maruthi", "mahindra" };
+            for (int i = 0; i < cars.Length; i++)
+            {
+                Console.WriteLine(cars[i]);
+            }
+        
+
+            int[] numbers = { 10, 20, 30, 40, 50 };
+            int index = 0;
+
+            foreach(int i in numbers)
+            { if(index==2)
+                Console.WriteLine(numbers);
+                
+            }
+            index++;    
+
+
+            //multidimementional array
+            // int[,] numbers = { { 123}, {568 }, {235} };
+            //   Console.WriteLine(numbers[0, 2]);
+            int[,] numbers ={ {1, 2, 3},
+                              {4,5,6 },
+                              {7,8,9 } };
+
+            Console.WriteLine(numbers[0, 1]);
+            Console.WriteLine(numbers[0, 2]);
+            Console.WriteLine(numbers[1, 0]);
+            Console.WriteLine(numbers[1, 1]);
+            Console.WriteLine(numbers[1, 2]);*/
+            //multidimentionnal array
+            string[,] name = { {"udhaya" },
+                               {"umesh" },
+                               {"durai" },
+                               { "sangeetha"} };
+            foreach(string i in name)
+            {
+                Console.WriteLine(i);
+            }
+            Console.ReadLine();
+
+            int[,] numbers = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 }, { 2, 3, 4 } };
+            for (int i = 0; i < numbers.GetLength(0); i++)
+            {
+                for ( int j = 0;j< numbers.GetLength(1); j++)
+                {
+                    Console.WriteLine(numbers[i, j]);
+                }
+            }
+            Console.ReadLine();
