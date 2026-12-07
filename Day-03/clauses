@@ -1,0 +1,120 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ifclass
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {//conditional class
+         //if
+            /* if (20 > 18)
+             {
+                 Console.WriteLine("20 is greater then 18");
+                 Console.ReadLine();
+             }
+            // ................................
+                 int age1 = 18;
+             int age = 26;
+             if (age1 < age)
+             {
+                 Console.WriteLine("correct");
+                 Console.ReadLine();
+
+
+             }
+             //.........................................
+             //if else
+             int time = 20;
+             if (time<20
+                 )
+             {
+                 Console.WriteLine("correct");
+                 Console.ReadLine();
+
+             }
+             else
+             {
+                 Console.WriteLine("wrong");
+                 Console.ReadLine();
+             }
+            //else if
+            int time = 22;
+            if (time <9)
+            {
+                Console.WriteLine("good morning");
+
+
+            }
+            else if (time >9)
+            {
+                Console.WriteLine("it afternoon");
+            }
+            else
+            {
+                Console.WriteLine("its a evening");
+                Console.ReadLine();
+            }
+            Console.ReadLine();
+            //short hand 
+            int mark;
+            Console.Write("enter your mark ");
+            mark = Convert.ToInt32(Console.ReadLine());
+            string result = (mark > 90) ? "very good" : "good";
+            Console.WriteLine(result);
+            Console.ReadLine();
+            //nested if
+            int x = 30;
+            int y = 35;
+            if (x >20 )
+            {
+                Console.WriteLine("true");
+                if (y > 30)
+                {
+                    Console.WriteLine("true");
+                }
+            }
+
+            //nested elseif
+            string username = "udi";
+            int password = 12;
+            if (username == "udi") 
+            {
+                Console.WriteLine("hii udi");
+                if (password == 12)
+                {
+                    Console.WriteLine("welcome");
+                }
+                else
+                {
+                    Console.WriteLine("wrong password");
+                }
+            }
+            else
+            {
+                Console.WriteLine("user name not  correct");
+            }
+            //door open
+            int open;
+            Console.WriteLine("enter the code");
+            open = Convert.ToInt32(Console.ReadLine());
+            if (open ==123
+                )
+            {
+                Console.WriteLine("welcome");
+            }
+            else
+            {
+                Console.WriteLine("pin wrong");
+            }*/
+
+
+
+
+            Console.ReadLine();
+        }
+    }
+}
