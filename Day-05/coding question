@@ -1,0 +1,10 @@
+int[] ages = { 20, 22, 18, 35, 48, 26, 87, 70 };
+            double sum = 0;
+            foreach(int i in ages)
+            {
+                sum = sum + i;
+            }
+            double average = sum / ages.Length;
+
+            Console.WriteLine("The average age is " + average);
+            Console.ReadLine();
