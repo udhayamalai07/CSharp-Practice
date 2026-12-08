@@ -1,0 +1,72 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace methods
+{
+    class Program
+    {
+        static void methed1()
+        {
+            Console.WriteLine("hello udhaya");
+            Console.ReadLine();
+
+        }//parameters and arguments
+        static void addnum1(int a, int b)
+        {
+            Console.WriteLine(a + b);
+            Console.ReadLine();
+        }
+        static void methed2(string name)
+        {
+            Console.WriteLine("name" + name);
+            Console.ReadLine();
+        }
+        static void method3(string name, int age)
+        {
+            Console.WriteLine("name" + name + "age" + age);
+            Console.ReadLine();
+        }//default para meters
+        static void method4(string name = "udhaya")
+        {
+            Console.WriteLine("name default parameter"+name);
+            Console.ReadLine();
+        }// return type 
+        static int M1(int x)
+        {
+            return 5 + x;
+        }
+        static string M2(string firstname, string secondname)
+        {
+            return firstname + secondname;
+        }
+        static void M3(string name1, string name2, string name3)
+        {
+            Console.WriteLine($"youngest child is :{name3}");
+        }
+
+
+
+
+             
+        static void Main(string[] args)
+        {
+            methed1();
+            addnum1(10,20);
+            methed2("umesh");
+            method3("udhaya", 24);
+            method4("umesh");
+            method4();
+            int add = M1(3);
+            Console.WriteLine("add" + add);
+            Console.ReadLine();
+            string fullname = M2("udhaya", "malai");
+            Console.WriteLine(fullname);
+            Console.ReadLine();
+            M3("udhaya", "umesh", "udhayaumesh");
+            Console.ReadLine();
+        }
+    }
+}
