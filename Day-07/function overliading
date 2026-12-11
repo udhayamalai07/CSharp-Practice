@@ -1,0 +1,22 @@
+
+
+class Program
+    {
+        static int add(int x, int y)
+        {
+            return x + y;
+        }
+
+        static double add(double x, double y)
+        {
+            return x + y;
+        }
+        static void Main(string[] args)
+        {
+            int one = add(20, 40);
+            double two = add(2.4, 5.3);
+            Console.WriteLine(one);
+            Console.WriteLine(two);
+            Console.ReadLine();
+    }     }
+}
