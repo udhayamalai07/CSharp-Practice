@@ -1,0 +1,66 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace variable_practice
+{
+    class Program
+    {
+        public static object ConvertTo { get; private set; }
+
+        static void Main(string[] args)
+        {  //first 
+            string name = "udhaya";
+            int age = 24;
+            string collage = "karpagam";
+            double percentage = 6.75;
+
+            Console.WriteLine(name+age+collage+percentage);
+             Console.ReadLine();
+            Console.WriteLine("...........................................");
+            Console.ReadLine();
+            //second
+            int a = 25;
+            int b = 34;
+            Console.WriteLine(a + b);
+            Console.ReadLine();
+            Console.WriteLine("...........................................");
+            Console.ReadLine();
+            //third
+            /*- Employee name
+           - Employee ID
+           - Salary
+           - Is employee permanent? (true/false)*/
+            string Employeename="udhaya";
+            int EmployeeID=1;
+            double Salary = 100000.5;
+            bool permenent = true;
+            Console.WriteLine(Employeename, EmployeeID, Salary, permenent);
+            Console.ReadLine();
+            //fourth
+            Console.WriteLine("...........................................");
+            Console.ReadLine();
+            Console.WriteLine("enter number first");
+            int c = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("enter second number");
+            int d = Convert.ToInt32(Console.ReadLine());
+            int f = c + d;
+            Console.WriteLine(f);
+            Console.WriteLine("...........................................");
+            Console.ReadLine();
+            //fifth
+          
+            
+            const int GSTpercentage = 5;
+            var price = 1000;
+          double percent = price*STpercentage/100
+            int finalprice =percent+price
+            Console.WriteLine("final bill" + finalprice);
+            Console.WriteLine("...........................................");
+            Console.ReadLine();
+
+        }
+    }
+}
