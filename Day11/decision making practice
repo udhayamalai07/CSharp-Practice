@@ -1,0 +1,195 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp4
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            /*char letter = 'a';
+            int value = letter;
+            Console.WriteLine(value);
+            Console.ReadLine();
+            // nested 
+
+           string user = "udhayad";
+            int password = 123;
+            if (user == "udhaya")
+            {
+                if(password == 123)
+                {
+                    Console.WriteLine("welcome");
+                    Console.ReadLine();
+                }
+                else
+                {
+                    Console.WriteLine("incorrect password");
+                    Console.ReadLine();
+                }
+            }
+            else
+            {
+                Console.WriteLine("incorrect user");
+                Console.ReadLine();
+            }
+            Console.WriteLine("enter your pin");
+            int pin = Convert.ToInt32(Console.ReadLine());
+            
+  
+             if (pin==123)
+            {
+                Console.WriteLine("enter you option");
+                int option = Convert.ToInt32(Console.ReadLine());
+                switch (option)
+                {
+                    case 1:Console.WriteLine("check balance");
+                        Console.ReadLine();
+                        break;
+                       
+
+                    case 2: Console.WriteLine("send money");
+                        Console.ReadLine();
+                        break;
+                    default:Console.WriteLine("option not found");
+                        Console.ReadLine();
+                        break;
+                        
+                } 
+            }
+            else
+            {
+                Console.WriteLine("wrong pin");
+                Console.ReadLine();
+            }
+            //even or odd //q1
+            Console.WriteLine("enter the number");
+            int number = Convert.ToInt32(Console.ReadLine());
+            if(number % 2 == 0)
+            {
+                Console.WriteLine("evev...");
+                Console.ReadLine();
+            }
+            else
+            {
+                Console.WriteLine("odd");
+                Console.ReadLine();
+            }
+            //q2
+            Console.WriteLine("enter no");
+            int num = Convert.ToInt32(Console.ReadLine());
+            if (num > 0)
+            {
+                Console.WriteLine("it positive number");
+                Console.ReadLine();
+
+            }else if (num < 0)
+            {
+                Console.WriteLine("its a negative no");
+                Console.ReadLine();
+            }
+            else
+            {
+                Console.WriteLine("it zero");
+                Console.ReadLine();
+            }
+
+            //q3
+            Console.WriteLine("enter your age");
+            int age = Convert.ToInt32(Console.ReadLine());
+            if (age >= 18)
+            {
+                Console.WriteLine("you are eligibel to vote");
+                Console.ReadLine();
+            }
+            else
+            {
+                Console.WriteLine("your are not eligible");
+                Console.ReadLine();
+            }
+            //q3
+            Console.WriteLine("enter your mark");
+            int mark = Convert.ToInt32(Console.ReadLine());
+            if(mark >= 90)
+            {
+                Console.WriteLine("O Grade");
+                Console.ReadLine();
+            }else if (mark >= 80)
+            {
+                Console.WriteLine("A Grade");
+                Console.ReadLine();
+            }else if (mark >= 60)
+            {
+                Console.WriteLine("B Grade");
+                Console.ReadLine();
+            }else if(mark>=35)
+            {
+                Console.WriteLine("PASS");
+                Console.ReadLine();
+            }
+            else
+            {
+                Console.WriteLine("fail");
+                Console.ReadLine();
+            }//q6
+            Console.Write("enter your admin name");
+            string admin = Console.ReadLine();
+            Console.Write("enter your password");
+            int password = Convert.ToInt32(Console.ReadLine());
+            if (admin == "udhaya")
+            {
+                if (password == 123)
+                {
+                    Console.WriteLine("login successfully");
+                    Console.ReadLine();
+                }
+                else
+                {
+                    Console.WriteLine("incorrect password");
+                    Console.ReadLine();
+                }
+            }
+            else
+            {
+                Console.WriteLine("incorrect user name");
+                Console.ReadLine();
+            };
+            //q7 
+            Console.WriteLine("enter your electric bill");
+            int bill = Convert.ToInt32(Console.ReadLine());
+            */
+            //q8
+            Console.WriteLine("enter the first  no");
+            int num1 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("enter the second  no");
+            int num2 = Convert.ToInt32(Console.ReadLine());
+            switch (num1,num2)
+            {
+
+                case 1:
+                    Console.WriteLine("add= " + num1 + num2);
+                    Console.ReadLine();
+                    break;
+                case 2:
+                    Console.WriteLine("sub= " + num1 - num2);
+                    Console.ReadLine();
+                    break;
+                case 3:
+                    Console.WriteLine("multiplication= " + num1 * num2);
+                    Console.ReadLine();
+                    break;
+                case 4:
+                    Console.WriteLine("divide= " + num1 / num2);
+                    Console.ReadLine();
+                    break;
+
+                default:Console.WriteLine("not found");
+                    Console.ReadLine();
+            }
+
+        }
+    }
+}
