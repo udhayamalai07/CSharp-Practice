@@ -1,0 +1,106 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp5
+{
+    class Program
+    {//method created 
+       /* void method()
+        {
+            Console.WriteLine("method creation");
+            Console.ReadLine();
+        }
+        void show()
+        {
+            Console.WriteLine("instance method");
+            Console.ReadLine();
+        }
+        //no paremeter no return type 
+         void m1()
+        {
+            Console.WriteLine("no paramater and no return type");
+            Console.ReadLine();
+
+        }
+        // with parameter no return value 
+        static void m2(string name)
+        {
+            Console.WriteLine("name" + name);
+            Console.ReadLine();
+        }
+        //no paramater retun value
+        static int m3()
+        {
+            return 2;
+        }
+        // whith return type and with parameter
+        static int add(int a,int b)
+        {
+            int sum = a + b;
+            return sum;
+        }*/
+        static void p1()
+        {
+            Console.WriteLine("program1 q");
+            Console.ReadLine();
+        }
+     static void p2(string name)
+        {
+            Console.WriteLine("greeting" + name);
+            Console.ReadLine();
+        }
+        static int add(int a,int b)
+        {
+            int sum =a + b;
+            return sum;
+
+        }
+        static int m3(int number)
+        { 
+
+            return number * number;
+        }
+        static void m4(int num)
+        { 
+            if(num%2==0)
+            {
+                Console.WriteLine("its even no");
+                Console.ReadLine();
+            }
+            else
+            {
+                Console.WriteLine("odd no");
+                Console.ReadLine();
+            }
+           
+            
+        }
+        static void Main(string[] args)
+        {
+            /* Program mcall = new Program();
+             mcall.method();
+             mcall.show();
+             mcall.m1();
+             m2("udhaya");
+             int result = m3();
+             Console.WriteLine("reult" + result);
+             Console.ReadLine();
+
+             int sum = add(2, 3);
+             Console.WriteLine("add" + sum);*/
+            p1();
+            p2("udhaya");
+            int result = add(1, 2);
+            Console.WriteLine("add two number:" + result);
+            Console.ReadLine();
+            int squre = m3(25);
+            Console.WriteLine("squre of 25:" + squre);
+            Console.ReadLine();
+            m4(3);
+
+        }
+    }
+}
